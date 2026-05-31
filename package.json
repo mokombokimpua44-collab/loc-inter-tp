@@ -1,0 +1,46 @@
+{
+  "name": "loc-inter-tp",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "npm@11.11.0",
+  "engines": {
+    "node": ">=20"
+  },
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=@locintertp/client",
+    "dev:client": "npm run dev --workspace=@locintertp/client",
+    "dev:admin": "npm run dev --workspace=@locintertp/admin",
+    "build": "turbo run build",
+    "build:client": "npm run build --workspace=@locintertp/client",
+    "build:admin": "npm run build --workspace=@locintertp/admin",
+    "start": "npm run start --workspace=@locintertp/client",
+    "start:admin": "npm run start --workspace=@locintertp/admin",
+    "lint": "turbo run lint",
+    "typecheck": "turbo run typecheck",
+    "prebuild": "npm run prebuild --workspace=@locintertp/client",
+    "pwa:icons": "npm run pwa:icons --workspace=@locintertp/client",
+    "brand:png": "node scripts/export-brand-png.mjs",
+    "export:clean": "node scripts/export-clean-copy.mjs",
+    "validate:release": "node scripts/release-validation.mjs",
+    "seed:btp-skeleton": "npx tsx scripts/seed-btp-skeleton.ts",
+    "purge:pro-messaging": "npx tsx scripts/purge-pro-messaging-retention.ts",
+    "release": "npm run validate:release",
+    "test:shared": "npm run test --workspace=@locintertp/shared",
+    "test:auth": "npm run test --workspace=@locintertp/auth",
+    "test:all": "npm run test:shared && npm run test:auth",
+    "test:localhost": "node scripts/localhost-smoke.mjs",
+    "remotion:studio": "npm run remotion:studio --workspace=@locintertp/client"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.2",
+    "eslint": "^9",
+    "eslint-config-next": "16.2.4",
+    "eslint-plugin-unused-imports": "^4.4.1",
+    "turbo": "^2.4.4",
+    "typescript": "^5"
+  }
+}

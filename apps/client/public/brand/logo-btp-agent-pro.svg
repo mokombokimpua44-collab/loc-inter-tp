@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 52" fill="none" role="img" aria-labelledby="t">
+  <title id="t">BTP Agent Pro</title>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#14B8A6"/>
+      <stop offset="100%" stop-color="#0F766E"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="4" width="44" height="44" rx="10" fill="url(#g)"/>
+  <text
+    x="22"
+    y="36"
+    text-anchor="middle"
+    font-family="system-ui, Arial Black, sans-serif"
+    font-size="26"
+    font-weight="800"
+    fill="#FFFFFF"
+  >B</text>
+  <text
+    x="56"
+    y="36"
+    font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif"
+    font-size="24"
+    font-weight="800"
+    fill="#115E59"
+    letter-spacing="-0.02em"
+  >TP Agent Pro</text>
+</svg>

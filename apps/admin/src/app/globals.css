@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-geist-sans);
+  --color-ops-bg: #0b1220;
+  --color-ops-panel: #111827;
+  --color-ops-border: #1f2937;
+  --color-ops-accent: #10b981;
+  --color-ops-muted: #9ca3af;
+}
+
+body {
+  background: var(--color-ops-bg);
+  color: #e5e7eb;
+}

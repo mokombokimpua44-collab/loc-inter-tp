@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  LOC INTER TP — version horizontale (palette : #1E3A8A structure, #EA580C accent, #0C1929 texte)
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" fill="none" aria-label="LOC INTER TP">
+  <rect width="320" height="200" fill="#FFFFFF"/>
+  <g transform="translate(60 8)">
+    <g fill="#1E3A8A">
+      <path d="M8 72V28l14-3.5 3 11-8.5 2.2V72H8z"/>
+      <path d="M36 24.5 50 21l3.2 50.5-14 3.5L36 24.5z"/>
+      <path d="M26 24 78 6l8.5 13-54 19.5L26 24z"/>
+      <path d="M78 6 128-5l8.5 12.5L86.5 19.5 78 6z"/>
+      <path d="M128-5 168-14l7 12-46.5 16.5L128-5z"/>
+    </g>
+    <rect
+      x="168"
+      y="-22"
+      width="14"
+      height="14"
+      rx="1"
+      fill="none"
+      stroke="#EA580C"
+      stroke-width="2.4"
+      transform="rotate(28 175 -15)"
+    />
+  </g>
+  <g transform="translate(160 118)" font-family="system-ui, Inter, ui-sans-serif, sans-serif" font-size="26" font-weight="800">
+    <text text-anchor="end" x="-3" y="0" fill="#0C1929">LOC INTER</text>
+    <text text-anchor="start" x="3" y="0" fill="#1E3A8A">TP</text>
+  </g>
+  <text
+    x="160"
+    y="148"
+    text-anchor="middle"
+    fill="#0C1929"
+    font-family="system-ui, Inter, ui-sans-serif, sans-serif"
+    font-size="13"
+    font-weight="500"
+    opacity="0.85"
+  >
+    Location matériel BTP — Vendée
+  </text>
+</svg>

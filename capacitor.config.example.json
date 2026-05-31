@@ -1,0 +1,11 @@
+{
+  "$comment": "Copier en capacitor.config.json après npm i @capacitor/core @capacitor/cli puis npx cap add ios android. Remplacez l'URL par votre déploiement Vercel.",
+  "appId": "pro.btpagent.app",
+  "appName": "BTP Agent Pro",
+  "webDir": "public",
+  "server": {
+    "androidScheme": "https",
+    "url": "https://VOTRE-URL-VERCEL.vercel.app",
+    "cleartext": false
+  }
+}

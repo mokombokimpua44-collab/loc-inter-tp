@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  LOC INTER TP  Logo 2 (premium, compact, même symbole renforcé sur TP)
+  Couleurs : bleu dominant #1E3A8A, orange #EA580C touche, blanc  fond transparent
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 248" fill="none" role="img" aria-labelledby="title2">
+  <title id="title2">LOC INTER TP</title>
+  <defs>
+    <linearGradient id="bluePremium" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1D4ED8"/>
+      <stop offset="100%" stop-color="#172554"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(180 4)">
+    <!-- Même structure symbolique (cohérence marque)  proportions resserrées -->
+    <path
+      d="M-58 2 L-46 0 L46 0 L58 2 L50 14 L-50 14 Z"
+      fill="#EA580C"
+    />
+    <path d="M-52 14 L-42 84 L-28 84 L-38 18 Z" fill="url(#bluePremium)"/>
+    <path d="M52 14 L42 84 L28 84 L38 18 Z" fill="url(#bluePremium)"/>
+    <rect x="-50" y="24" width="100" height="86" rx="12" fill="url(#bluePremium)"/>
+    <rect x="-50" y="24" width="6" height="86" rx="1" fill="#EA580C" opacity="0.95"/>
+    <path
+      d="M-6 2 Q10 -6 26 6 L22 16 Q8 10 -6 14 Z"
+      fill="#FFFFFF"
+      opacity="0.92"
+    />
+    <!-- TP mis en avant (plus grand, tracking serré) -->
+    <text
+      x="0"
+      y="88"
+      text-anchor="middle"
+      font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif"
+      font-size="52"
+      font-weight="800"
+      fill="#FFFFFF"
+      letter-spacing="-0.04em"
+    >TP</text>
+  </g>
+  <!-- LOC INTER  légende compacte, bleu dominant -->
+  <text
+    x="180"
+    y="210"
+    text-anchor="middle"
+    font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif"
+    font-size="15"
+    font-weight="600"
+    fill="#1E3A8A"
+    letter-spacing="0.42em"
+  >LOC INTER</text>
+  <!-- Touche orange minimaliste -->
+  <circle cx="180" cy="228" r="3" fill="#EA580C"/>
+</svg>

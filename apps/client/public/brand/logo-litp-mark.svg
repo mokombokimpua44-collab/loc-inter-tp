@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Monogramme seul sur fond blanc -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-8 -18 200 108" fill="none" aria-label="LOC INTER TP">
+  <rect x="-8" y="-18" width="200" height="108" fill="#FFFFFF"/>
+  <g fill="#FF6B00">
+    <path d="M8 72V28l14-3.5 3 11-8.5 2.2V72H8z"/>
+    <path d="M36 24.5 50 21l3.2 50.5-14 3.5L36 24.5z"/>
+    <path d="M26 24 78 6l8.5 13-54 19.5L26 24z"/>
+    <path d="M78 6 128-5l8.5 12.5L86.5 19.5 78 6z"/>
+    <path d="M128-5 168-14l7 12-46.5 16.5L128-5z"/>
+  </g>
+  <rect
+    x="168"
+    y="-22"
+    width="14"
+    height="14"
+    rx="1"
+    fill="none"
+    stroke="#FF6B00"
+    stroke-width="2.4"
+    transform="rotate(28 175 -15)"
+  />
+</svg>
